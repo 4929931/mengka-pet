@@ -1,0 +1,63 @@
+# Only publish the application source and repository documentation.
+*
+!.gitignore
+!README.md
+!DEPLOY.md
+!LICENSE
+!LICENSE.*
+!backend/
+!backend/**
+!frontend/
+!frontend/**
+!Dockerfile
+!docker-compose.yml
+!.dockerignore
+!.env.docker.example
+
+# Runtime data and secrets
+**/data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs and archives
+*.log
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Dependencies and generated output
+**/node_modules/
+**/dist/
+**/.frontend-build/
+**/coverage/
+
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+backend/qq-pet
+backend/mengka-pet
+frontend/qq-pet-frontend
+frontend/mengka-pet-frontend
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Container setup template and bundled PK source data
+!.env.docker.example
